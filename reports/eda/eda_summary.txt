@@ -1,0 +1,34 @@
+
+NUMBER OF ORDERS PREDICTION
+EXPLORATORY DATA ANALYSIS REPORT
+===========================================
+
+Total daily observations: 374
+
+Total customer orders: 19,960
+
+Average daily orders: 53.37
+
+Maximum daily orders: 142
+
+Minimum daily orders: 0
+
+Total revenue: 10,642,110.80
+
+Highest order month:
+2011-11-30 00:00:00
+
+Lowest order month:
+2011-12-31 00:00:00
+
+Highest average weekday:
+3
+
+Lowest average weekday:
+5
+
+EDA visualizations saved in:
+C:\Users\chaud\OneDrive\Desktop\AI_Internship_Projects\Number_of_Orders_Prediction\reports\eda
+
+===========================================
+EDA COMPLETED SUCCESSFULLY

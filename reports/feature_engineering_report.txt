@@ -1,0 +1,58 @@
+
+NUMBER OF ORDERS PREDICTION
+FEATURE ENGINEERING REPORT
+=============================================
+
+Original daily records: 374
+
+Rows removed due to insufficient history: 30
+
+Final daily feature records: 344
+
+Daily features created:
+
+Calendar:
+- Year
+- Month
+- Day
+- DayOfWeek
+- DayOfYear
+- Quarter
+- WeekOfYear
+- IsWeekend
+- IsMonthStart
+- IsMonthEnd
+- Month_Sin
+- Month_Cos
+- DayOfWeek_Sin
+- DayOfWeek_Cos
+
+Holiday:
+- IsHoliday (UK public holidays)
+
+Lag:
+- Orders_Lag_1
+- Orders_Lag_2
+- Orders_Lag_3
+- Orders_Lag_7
+- Orders_Lag_14
+- Orders_Lag_30
+
+Rolling:
+- Rolling_Mean_7
+- Rolling_Mean_14
+- Rolling_Mean_30
+- Rolling_Std_7
+- Rolling_Std_30
+
+Weekly feature records: 38
+
+Target variable: NumberOfOrders
+
+Campaign and discount information:
+Not available in original dataset.
+
+All lag and rolling features use historical observations only.
+
+=============================================
+FEATURE ENGINEERING COMPLETED

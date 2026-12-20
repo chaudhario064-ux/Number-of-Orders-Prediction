@@ -1,0 +1,32 @@
+
+NUMBER OF ORDERS PREDICTION
+MODEL EVALUATION REPORT
+========================================
+Evaluation Dataset:
+test_predictions.csv
+Total Test Records: 69
+Evaluation Start Date: 2011-10-02
+Evaluation End Date: 2011-12-09
+PERFORMANCE METRICS
+----------------------------------------
+Mean Absolute Error (MAE): 18.3387
+Root Mean Squared Error (RMSE): 24.1425
+R2 Score: 0.6257
+Mean Absolute Percentage Error (MAPE): 27.43%
+ERROR ANALYSIS
+----------------------------------------
+Mean Actual Orders: 81.57
+Mean Predicted Orders: 67.58
+Maximum Absolute Error: 51.16
+Minimum Absolute Error: 0.00
+OUTPUT FILES
+----------------------------------------
+evaluation_metrics.csv
+detailed_predictions.csv
+actual_vs_predicted.png
+prediction_scatter.png
+error_distribution.png
+absolute_error.png
+Note:
+Metrics are calculated from the existing chronological
+test predictions. No model retraining was performed.

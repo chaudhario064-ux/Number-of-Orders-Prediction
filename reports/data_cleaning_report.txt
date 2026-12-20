@@ -1,0 +1,33 @@
+
+NUMBER OF ORDERS PREDICTION
+DATA CLEANING REPORT
+===============================================
+
+Original transaction records: 541,909
+Duplicate records removed: 5,268
+Cancelled transaction rows removed: 9,251
+Invalid sales records removed: 2,512
+
+Missing customer IDs in original dataset: 135,037
+Missing descriptions in original dataset: 1,454
+
+Cleaned transaction records: 524,878
+
+Unique products: 3,922
+Unique customers: 4,338
+
+Date range:
+Start: 2010-12-01 00:00:00
+End: 2011-12-09 00:00:00
+
+Daily dataset records: 374
+Daily product dataset records: 276,705
+
+Total unique daily invoices:
+19,960
+
+Total revenue:
+10,642,110.80
+
+===============================================
+DATA PREPROCESSING COMPLETED

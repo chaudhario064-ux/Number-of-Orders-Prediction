@@ -1,0 +1,13 @@
+NUMBER OF ORDERS PREDICTION - MODEL TRAINING REPORT
+============================================================
+
+Total records: 344
+Training records: 275
+Testing records: 69
+Features used: 33
+Best model: Random Forest
+
+            Model       MAE      RMSE       R2
+    Random Forest 18.338688 24.142457 0.625723
+Linear Regression 19.404706 24.235018 0.622847
+          XGBoost 20.091475 25.979571 0.566594
